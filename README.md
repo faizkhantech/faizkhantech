@@ -37,14 +37,7 @@ what they do step by step, and scoring the result with tests instead of impressi
 
 The two are designed to be used together:
 
-```mermaid
-flowchart LR
-    T["Task"] --> A["ai-agent: plan, act, observe"]
-    A <-->|MCP| S["mcp-tool-server: sandboxed tools"]
-    A --> J["trajectory.jsonl"]
-    J --> E["eval harness: checkers"]
-    E --> R["pass rate and per-task results"]
-```
+<p align="center"><img src="assets/flow.svg" alt="ai-agent uses mcp-tool-server over MCP; trajectories are scored by the eval harness" width="100%" /></p>
 
 ---
 

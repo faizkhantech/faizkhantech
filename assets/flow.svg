@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 200" width="900" height="200" role="img" aria-label="Task goes to ai-agent, which uses mcp-tool-server over MCP and writes a trajectory that the eval harness scores into a pass rate">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8B90C9"/></marker>
+  </defs>
+  <style>
+    .b{fill:#F3F4FF;stroke:#4A4FE6;stroke-width:1.5}
+    .k{fill:#FFF8E6;stroke:#E0A400;stroke-width:1.5}
+    .t{font:600 14px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#16182B}
+    .s{font:400 12px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#5A5E78}
+    .l{stroke:#8B90C9;stroke-width:1.6;fill:none}
+    @media (prefers-color-scheme: dark){ .b{fill:#1E2140} .k{fill:#2E2715} .t{fill:#F2F3F8} .s{fill:#A3A7BC} }
+  </style>
+  <rect class="k" x="10" y="20" width="110" height="56" rx="10"/><text class="t" x="65" y="53" text-anchor="middle">Task</text>
+  <rect class="b" x="170" y="12" width="200" height="72" rx="10"/><text class="t" x="270" y="44" text-anchor="middle">ai-agent</text><text class="s" x="270" y="64" text-anchor="middle">plan · act · observe</text>
+  <rect class="b" x="170" y="120" width="200" height="68" rx="10"/><text class="t" x="270" y="150" text-anchor="middle">mcp-tool-server</text><text class="s" x="270" y="170" text-anchor="middle">sandboxed tools</text>
+  <rect class="b" x="420" y="20" width="150" height="56" rx="10"/><text class="t" x="495" y="53" text-anchor="middle">trajectory.jsonl</text>
+  <rect class="b" x="620" y="12" width="130" height="72" rx="10"/><text class="t" x="685" y="44" text-anchor="middle">eval harness</text><text class="s" x="685" y="64" text-anchor="middle">checkers</text>
+  <rect class="k" x="790" y="20" width="100" height="56" rx="10"/><text class="t" x="840" y="45" text-anchor="middle">pass rate</text><text class="s" x="840" y="63" text-anchor="middle">per task</text>
+  <path class="l" d="M120 48 H166" marker-end="url(#a)"/>
+  <path class="l" d="M270 86 V116" marker-start="url(#a)" marker-end="url(#a)"/><text class="s" x="282" y="106">MCP</text>
+  <path class="l" d="M370 48 H416" marker-end="url(#a)"/>
+  <path class="l" d="M570 48 H616" marker-end="url(#a)"/>
+  <path class="l" d="M750 48 H786" marker-end="url(#a)"/>
+</svg>
