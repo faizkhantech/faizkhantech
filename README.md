@@ -39,11 +39,11 @@ The two are designed to be used together:
 
 ```mermaid
 flowchart LR
-    T[Task] --> A[ai-agent<br/>plan → act → observe]
-    A <-->|MCP| S[mcp-tool-server<br/>sandboxed tools]
-    A --> J[(trajectory.jsonl)]
-    J --> E[eval harness<br/>checkers]
-    E --> R[pass rate + per-task results]
+    T["Task"] --> A["ai-agent: plan, act, observe"]
+    A <-->|MCP| S["mcp-tool-server: sandboxed tools"]
+    A --> J["trajectory.jsonl"]
+    J --> E["eval harness: checkers"]
+    E --> R["pass rate and per-task results"]
 ```
 
 ---
