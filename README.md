@@ -5,8 +5,8 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/faiz-khan-36b44a323"><img src="https://img.shields.io/badge/LinkedIn-Faiz_Khan-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:faizkhan26january@gmail.com"><img src="https://img.shields.io/badge/Email-faizkhan26january%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/FaizKhan8957/mcp-tool-server"><img src="https://img.shields.io/badge/Open_source-mcp--tool--server-24292F?style=flat-square&logo=github" alt="mcp-tool-server" /></a>
-  <a href="https://github.com/FaizKhan8957/ai-agent"><img src="https://img.shields.io/badge/Open_source-ai--agent-24292F?style=flat-square&logo=github" alt="ai-agent" /></a>
+  <a href="https://github.com/faizkhantech/mcp-tool-server"><img src="https://img.shields.io/badge/Open_source-mcp--tool--server-24292F?style=flat-square&logo=github" alt="mcp-tool-server" /></a>
+  <a href="https://github.com/faizkhantech/ai-agent"><img src="https://img.shields.io/badge/Open_source-ai--agent-24292F?style=flat-square&logo=github" alt="ai-agent" /></a>
 </p>
 
 I'm a software engineer at **Ethara AI**. I work on the part of AI that answers a simple question:
@@ -32,8 +32,8 @@ what they do step by step, and scoring the result with tests instead of impressi
 
 | Project | What it is | |
 | --- | --- | --- |
-| [**mcp-tool-server**](https://github.com/FaizKhan8957/mcp-tool-server) | A Model Context Protocol server that gives agents 8 sandboxed, read-only tools: files, CSV/JSON/JSONL queries (handy for eval results), a safe calculator, allowlisted HTTP, read-only SQLite and git info. | 133 tests · CI |
-| [**ai-agent**](https://github.com/FaizKhan8957/ai-agent) | An agent with an explicit plan → tool call → observe loop. Plugs in any MCP server, logs every step as a JSONL trajectory, and ships a small eval harness that reports a pass rate. | 81 tests · CI |
+| [**mcp-tool-server**](https://github.com/faizkhantech/mcp-tool-server) | A Model Context Protocol server that gives agents 8 sandboxed, read-only tools: files, CSV/JSON/JSONL queries (handy for eval results), a safe calculator, allowlisted HTTP, read-only SQLite and git info. | 133 tests · CI |
+| [**ai-agent**](https://github.com/faizkhantech/ai-agent) | An agent with an explicit plan → tool call → observe loop. Plugs in any MCP server, logs every step as a JSONL trajectory, and ships a small eval harness that reports a pass rate. | 81 tests · CI |
 
 The two are designed to be used together:
 
