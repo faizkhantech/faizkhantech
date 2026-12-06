@@ -34,6 +34,7 @@ what they do step by step, and scoring the result with tests instead of impressi
 | --- | --- | --- |
 | [**mcp-tool-server**](https://github.com/faizkhantech/mcp-tool-server) | A Model Context Protocol server that gives agents 8 sandboxed, read-only tools: files, CSV/JSON/JSONL queries (handy for eval results), a safe calculator, allowlisted HTTP, read-only SQLite and git info. | 133 tests · CI |
 | [**ai-agent**](https://github.com/faizkhantech/ai-agent) | An agent with an explicit plan → tool call → observe loop. Plugs in any MCP server, logs every step as a JSONL trajectory, and ships a small eval harness that reports a pass rate. | 81 tests · CI |
+| [**the-agentic-ai-space**](https://github.com/faizkhantech/the-agentic-ai-space) | My personal command centre: agents draft LinkedIn posts, email replies, GitHub changes and job applications, and nothing goes out until I approve it on the dashboard. Next.js + FastAPI. | Live · daily use |
 
 The two are designed to be used together:
 
